@@ -7,7 +7,7 @@
 
 Student at Universitas Teknologi Yogyakarta building full-stack web apps, mobile apps, and developer tools. Digital creator at [muzaaqi.my.id](https://www.muzaaqi.my.id).
 
-- **Currently building:** Full-stack web platforms, Flutter mobile apps, and Linux/Hyprland tooling (`Aetheris`)
+- **Currently building:** Full-stack web platforms, Flutter mobile apps, and Linux
 - **Exploring:** Rust, edge serverless architecture, and AI-assisted developer workflows
 - **Open to:** Collaboration, freelance projects, and technical discussions
 
