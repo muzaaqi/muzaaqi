@@ -1,34 +1,79 @@
-<img src="github_banner.png" alt="GitHub Banner" width="100%" style="border-radius:25%;"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github_banner_dark.png" />
+  <img src="github_banner.png" alt="Muzaaqi banner" width="100%" />
+</picture>
 
-## 💫 About Me:
+## About
 
-👨🏻‍🎓 Students at Universitas Teknologi Yogyakarta <br>📷 Digital Creator
+Student at Universitas Teknologi Yogyakarta building full-stack web apps, mobile apps, and developer tools. Digital creator at [muzaaqi.my.id](https://www.muzaaqi.my.id).
 
-## 💻 Tech Stack:
+- **Currently building:** Full-stack web platforms, Flutter mobile apps, and Linux/Hyprland tooling (`Aetheris`)
+- **Exploring:** Rust, edge serverless architecture, and AI-assisted developer workflows
+- **Open to:** Collaboration, freelance projects, and technical discussions
+
+## Tech Stack
+
+**Languages & Runtimes**
+
 <p>
-  <a href="#">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,figma,docker,cloudflare,nodejs,nextjs,flask,express,prisma,supabase,vite,react,tailwind" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,rust,dart,bun,nodejs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,py,rust,dart,bun,nodejs&theme=light" alt="Languages and Runtimes" />
+  </picture>
 </p>
 
-## 📊 GitHub Stats:
+**Frameworks & UI**
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muzaaqi&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=muzaaqi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true&order=2" height="150" alt="languages graph"  />
-</div> -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,svelte,flutter,vite,tailwind&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,flutter,vite,tailwind&theme=light" alt="Frameworks and UI" />
+  </picture>
+</p>
 
-<!-- <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muzaaqi&radius=16&theme=github-dark&area=true&order=5&custom_title=Activity%20Graph&hide_border=true&hide_title=true&point=E7FCFF" height="300" alt="activity-graph graph"  />
-</div> -->
+**Data & Backend**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph.svg">
-</picture>
-<!-- 
-## 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=muzaaqi&theme=onestar&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=true&order=4" height="150" alt="trophy graph"  />
-</div> -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=elysia,express,postgres,supabase,prisma&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=elysia,express,postgres,supabase,prisma&theme=light" alt="Data and Backend" />
+  </picture>
+</p>
+
+**Infrastructure & Design**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare,docker,figma&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=cloudflare,docker,figma&theme=light" alt="Infrastructure and Design" />
+  </picture>
+</p>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/muzaaqi.svg?bg=transparent&border=false&mode=dark" />
+    <img src="https://shieldcn.dev/chart/github/commits/muzaaqi.svg?bg=transparent&border=false&mode=light" alt="Lifetime GitHub commits" />
+  </picture>
+</p>
+
+<!--
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph.svg" />
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/muzaaqi/muzaaqi/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
+-->
+
+## Connect
+
+<p>
+  <a href="https://www.muzaaqi.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/muzaaqi.my.id.svg?logo=googlechrome&variant=secondary&size=sm&mode=dark" /><img src="https://shieldcn.dev/badge/muzaaqi.my.id.svg?logo=googlechrome&variant=secondary&size=sm&mode=light" alt="Website" /></picture></a>
+  <a href="mailto:muzaaqi@yahoo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/muzaaqi%40yahoo.com.svg?logo=maildotru&variant=secondary&size=sm&mode=dark" /><img src="https://shieldcn.dev/badge/muzaaqi%40yahoo.com.svg?logo=maildotru&variant=secondary&size=sm&mode=light" alt="Email" /></picture></a>
+  <a href="https://instagram.com/muzaaqi_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/%40muzaaqi__.svg?logo=instagram&variant=secondary&size=sm&mode=dark" /><img src="https://shieldcn.dev/badge/%40muzaaqi__.svg?logo=instagram&variant=secondary&size=sm&mode=light" alt="Instagram" /></picture></a>
+  <a href="https://x.com/muzaaqi_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/%40muzaaqi__.svg?logo=x&variant=secondary&size=sm&mode=dark" /><img src="https://shieldcn.dev/badge/%40muzaaqi__.svg?logo=x&variant=secondary&size=sm&mode=light" alt="X" /></picture></a>
+  <a href="https://discord.gg/Xsb8bCkUq7"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/discord/members/Xsb8bCkUq7.svg?variant=secondary&size=sm&mode=dark" /><img src="https://shieldcn.dev/discord/members/Xsb8bCkUq7.svg?variant=secondary&size=sm&mode=light" alt="Discord server" /></picture></a>
+</p>
