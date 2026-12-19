@@ -16,37 +16,25 @@ Student at Universitas Teknologi Yogyakarta building full-stack web apps, mobile
 **Languages & Runtimes**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,rust,dart,bun,nodejs&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,py,rust,dart,bun,nodejs&theme=light" alt="Languages and Runtimes" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=ts,py,rust,dart,bun,nodejs" alt="Languages and Runtimes" />
 </p>
 
 **Frameworks & UI**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,svelte,flutter,vite,tailwind&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,flutter,vite,tailwind&theme=light" alt="Frameworks and UI" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,flutter,vite,tailwind" alt="Frameworks and UI" />
 </p>
 
 **Data & Backend**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=elysia,express,postgres,supabase,prisma&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=elysia,express,postgres,supabase,prisma&theme=light" alt="Data and Backend" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=elysia,express,postgres,supabase,prisma" alt="Data and Backend" />
 </p>
 
 **Infrastructure & Design**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare,docker,figma&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=cloudflare,docker,figma&theme=light" alt="Infrastructure and Design" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=cloudflare,docker,figma" alt="Infrastructure and Design" />
 </p>
 
 ## Activity
